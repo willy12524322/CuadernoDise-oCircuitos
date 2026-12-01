@@ -87,6 +87,12 @@ flowchart LR
 | **7 segmentos** | Número en BCD → segmentos que dibujan el dígito |
 | **Implementar funciones** | Con bloques se *copia la tabla* en vez de simplificar |
 
+## 🧪 Práctica de la unidad
+
+| Práctica | Qué se hizo | Archivo |
+|---|---|:-:|
+| **APE 05** · Codificación, decodificación y encaminamiento de datos | Tecla → 74LS148 → 74LS47 → display en protoboard, y 74LS138 (DEMUX) y 74LS153 (MUX) en simulación | [📄 Abrir](unidad-2/practica-ape-05-codificacion-decodificacion.md) |
+
 ---
 
 [⬅️ Volver al índice](../README.md)
