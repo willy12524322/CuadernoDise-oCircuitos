@@ -60,24 +60,6 @@ flowchart LR
 
 ---
 
-## Cómo está organizado el repositorio
-
-```text
-CuadernoDise-oCircuitos-main/
-├── README.md              ← esta portada
-├── docs/                  ← apuntes en Markdown
-│   ├── unidad-1.md        ← índice de la Unidad 1
-│   ├── unidad-2.md        ← índice de la Unidad 2
-│   ├── unidad-3.md        ← índice de la Unidad 3
-│   ├── semana-XX-*.md     ← apuntes de cada semana
-│   ├── formulario-rapido.md
-│   └── glosario.md
-└── assets/
-    └── semana-XX/         ← imágenes de cada semana
-```
-
----
-
 ## Declaración de IA
 
 ### Herramienta utilizada
