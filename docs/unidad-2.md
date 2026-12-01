@@ -87,8 +87,6 @@ flowchart LR
 | **7 segmentos** | Número en BCD → segmentos que dibujan el dígito |
 | **Implementar funciones** | Con bloques se *copia la tabla* en vez de simplificar |
 
-> 🧪 Esta unidad se aplica en la práctica **APE 05** (encaminamiento y visualización de datos).
-
 ---
 
 [⬅️ Volver al índice](../README.md)
