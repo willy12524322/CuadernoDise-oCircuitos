@@ -1,4 +1,4 @@
-[Regresar al inicio](../README.md)
+[Volver](../README.md)
 
 # Diseño de Circuitos · Unidad 2
 
