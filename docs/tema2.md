@@ -1,4 +1,4 @@
-[Regresar al índice](PEGA_AQUI_EL_LINK_DEL_INDICE)
+[Regresar al índice](Temas-Unidad2.md)
 
 # Latches y señal de reloj
 
