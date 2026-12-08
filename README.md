@@ -48,7 +48,7 @@ flowchart LR
 | Unidad | Tema | Estado | Enlace |
 |:---:|---|:---:|:---:|
 | **1** | Lógica combinacional con diseño clásico: sistemas numéricos, álgebra de Boole, Karnaugh, NAND/NOR y circuitos aritméticos | ✅ Disponible | [📘 Ir a la Unidad 1](docs/unidad-1.md) |
-| **2** | Por completar | 🚧 En construcción | [📗 Ir a la Unidad 2](docs/Temas-Unidad2) |
+| **2** | Por completar | 🚧 En construcción | [📗 Ir a la Unidad 2](docs/Temas-Unidad2.md) |
 | **3** | Por completar | 🚧 En construcción | [📙 Ir a la Unidad 3](docs/unidad-3.md) |
 
 ### Material de consulta (para todo el cuaderno)
